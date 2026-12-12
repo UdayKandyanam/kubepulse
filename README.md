@@ -336,6 +336,8 @@ Why a snapshot file instead of a live cluster connection: a file works anywhere,
 
 Why diagnose only: the moment a tool can change things, every run needs a permissions conversation, and the tool stops being something you reach for casually at 3 AM. Reading state and suggesting next steps keeps it safe to run anywhere. The next step is advice for a human, not an action the tool takes.
 
+I record the bigger design decisions in `docs/adr`. The first one covers the detector registry: [docs/adr/0001-detector-registry.md](docs/adr/0001-detector-registry.md).
+
 ## Limits
 
 * The report is only as good as the snapshot. Stale input gives a confident looking report about a cluster that has already moved on.
